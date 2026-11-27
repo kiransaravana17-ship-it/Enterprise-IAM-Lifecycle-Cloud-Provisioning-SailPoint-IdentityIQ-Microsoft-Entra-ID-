@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE Bundle PUBLIC "sailpoint.dtd" "sailpoint.dtd">
+<Bundle displayName="BR - Active Engineering Employee" name="BR-Engineering-Employee" type="business">
+  <Attributes>
+    <Map>
+      <entry key="accountSelectorRules"/>
+      <entry key="allowDuplicateAccounts" value="false"/>
+      <entry key="allowMultipleAssignments" value="false"/>
+      <entry key="mergeTemplates" value="false"/>
+      <entry key="sysDescriptions">
+        <value>
+          <Map>
+            <entry key="en_US"/>
+          </Map>
+        </value>
+      </entry>
+    </Map>
+  </Attributes>
+  <Owner>
+    <Reference class="sailpoint.object.Identity" name="spadmin"/>
+  </Owner>
+  <Requirements>
+    <Reference class="sailpoint.object.Bundle" name="IT-Entra-Engineering-Access"/>
+  </Requirements>
+  <Selector>
+    <IdentitySelector>
+      <MatchExpression>
+        <MatchTerm name="Status" type="IdentityAttribute" value="Active"/>
+        <MatchTerm name="Department" type="IdentityAttribute" value="Engineering"/>
+      </MatchExpression>
+    </IdentitySelector>
+  </Selector>
+</Bundle>

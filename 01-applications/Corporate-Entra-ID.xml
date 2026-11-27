@@ -1,0 +1,875 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE Application PUBLIC "sailpoint.dtd" "sailpoint.dtd">
+<Application connector="sailpoint.connector.AzureADConnector" featuresString="AUTHENTICATE, PROVISIONING, SYNC_PROVISIONING, PASSWORD, ENABLE, SEARCH" icon="internetIcon" name="Corporate-Entra-ID" profileClass="" type="Azure Active Directory">
+  <AccountCorrelationConfig>
+    <Reference class="sailpoint.object.CorrelationConfig" name="EntraID-DisplayName-Correlation"/>
+  </AccountCorrelationConfig>
+  <Attributes>
+    <Map>
+      <entry key="IQServiceConfiguration">
+        <value>
+          <List>
+            <Map>
+              <entry key="IQServiceHost"/>
+              <entry key="IQServicePassword"/>
+              <entry key="IQServicePort"/>
+              <entry key="IQServiceUser"/>
+              <entry key="useTLSForIQService">
+                <value>
+                  <Boolean/>
+                </value>
+              </entry>
+            </Map>
+          </List>
+        </value>
+      </entry>
+      <entry key="accountDeltaToken" value="igcpzgn3VHO90OWQa0GOxFFeX9dFHlLiM0fGSt4PwU8B6T69jTBSfMPVM6bgLCr3GgkeWWJowt8w0Jz6OEVinzPINnip__5_m8ojYXGgjfXlFb8_6yj6I8hDP1e-viLRypILRvJmbSeHUit_oclBZLMXyNv-itE3_Atp1-ECnq77xmiAD6uAKysPn-uge5ol5mxM_ANi_VHVlg-rFgQuYNACSL72qd0ZgoUhsEzcsLA8WibzDBbLKi_1cv21_po-KiwtE6bH-IjOL_wf3x52v7Yk145bAXI2_d-uiHQzetDaQVqcbqxiRABMXvR9vCUTF0bQ5csxQuPq8Muk7vX4TNsqbfFEBdZziUFakU-HfA8SijSDtJA0enJJPo_dkqxswu6EjdZRr73Hpnfn6oPGM2kejrUXVzP6V-xcleK69y_Prs7eqQjsSqWbtbMdz5U2IZ_EVZWVdcgGSJHW2_Sp8QeES1VqykDpLjUKOcxOTFhtYL7KxUlNIVp57CW2tR-UxNnjbX31J4hrZaYTY-BbMlMdZRcHxCMdLBZvdf0-PgteftJR1WwxCZWSCUsca4YojPGQJjmLkevXHPpILGLrRjUqqM6LTb3TSRxtP4udlewuoiJQWiZ63xB5hbLfWl1DS0i9niUlNe3dc6FgOaNzEa4KrO5QdqeF3LSmP5WYgIxYS09Yg3II6ec_qd05xx20tKwcGfm48NSd4fthsEkHRll5BbaVUFV_WKNtatW2Eut_vysxgg-3g6jleeKhW1S33CcZjyFnYYOxB3viiOLlcIT53d24dvRFRBqSFiNuFyJaA58d-8X29CHBYQbtpvyM87IQUHk6lJ9cBC7nnt2IlPAWWfoABbFtLT_NUu4q_xEfPXlr90R_C4F-nO0Ru1tTfTB42dxq88klAoHivDoZ6hJAXvBPhYuD87bS44zCEpfVJZkM4ncg04Iaj4mwwrT6NDe3hAMeC2zqbMRe3cIAqZkMW8xHZPrc4ajotbGxVBKy9A4QRU5pMJ_bIAezT8V8jQyjcJiP933X4PYZg6b2k1cIYo3fhk1TCxZl0O1iUuasz0DpPlOftWvGf86GtH4YVTPbAKy35_3uvegZPTPjgBx6McjuZPnolpxEe9H9zD8z22RmYaxdXvQHEySblFwqiVwKiQdWs8BFVRtRCvYdkHlrzDLy6ju77FLlE7RUGuQ81KJYugqF-QdIDlfrB8Dx48eAySFYXjCD6atgixVEXJT6YvDaFxrUZvtD5l-GZFbSDPKodN4z6du7RPsoW-nw1WI0zBR-5vOSqkRWUKJziSaj_e-PiCV1_0YtHbaHC4vmGCuTY86gZZqECpeHGHSx7yZGAd1NwK4ds38fb0Wu9v2n4yHC9Ec4mB5HFXvVFJKgD7dBbePi0Wv64bdtpohUBwyE4o66k0FwtGD1VHwop4qx9lHepe-QuakBgyDUeUePKqvJabe4blGFBPrwR8imtJexsgaFZLyrNPVmVCMg6npwWDM_CU4Bet07MORuMHZyLU9PFqUjJpPqYT1hpQ-y1mknIDw4j7zEY24yGcTu-g.Mm6uwMJLoamNCLZNlJDXH6C55cu1EvSTJbHCcOeA1Pg"/>
+      <entry key="acctAggregationEnd">
+        <value>
+          <Date>1795273251998</Date>
+        </value>
+      </entry>
+      <entry key="acctAggregationStart">
+        <value>
+          <Date>1795273248603</Date>
+        </value>
+      </entry>
+      <entry key="afterProvisioningRule"/>
+      <entry key="aggregateHiddenAccessPackages">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="aggregationPartitioned">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="aggregationType" value="account"/>
+      <entry key="authSearchAttributes">
+        <value>
+          <List>
+            <String>userPrincipalName</String>
+          </List>
+        </value>
+      </entry>
+      <entry key="authURL"/>
+      <entry key="azureADRolesFilter"/>
+      <entry key="azureRolesFilter"/>
+      <entry key="beforeProvisioningRule"/>
+      <entry key="channelFilter"/>
+      <entry key="clientCertAuthEnabled" value="true"/>
+      <entry key="clientID" value="YOUR_ENTRA_CLIENT_ID"/>
+      <entry key="clientSecret" value="YOUR_ENTRA_CLIENT_SECRET"/>
+      <entry key="compositeDefinition"/>
+      <entry key="directoryRolesFilter"/>
+      <entry key="domainName" value="sailpointlab2026outlook.onmicrosoft.com"/>
+      <entry key="enableAccessPackageManagement">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="enableAdministrativeUnits">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="enableMailContactGovernance">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="enablePIM">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="enableTeamsGovernance">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="enableTeamsNotifications">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="encrypted" value="clientSecret,refresh_token,clientCertificate,private_key,privateKeyPassword,exchangeUserPassword,teamsBotSecret,IQServiceConfiguration.IQServicePassword,oauth_token_info"/>
+      <entry key="exchangeUserName"/>
+      <entry key="exchangeUserPassword" value="1:ACP:ZZWBjjupiioSePn3KO/bfeR123ouznzMCmhKwsZOMM8="/>
+      <entry key="exoAuthenticationType" value="CERTIFICATE_BASED_AUTHENTICATION"/>
+      <entry key="exoCertificateThumbprint"/>
+      <entry key="grantType" value="CLIENT_CREDENTIALS"/>
+      <entry key="groupDeltaToken" value="igcpzgn3VHO90OWQa0GOxFFeX9dFHlLiM0fGSt4PwU_OS5ZwpTlQfBd9aw7OpPJZRnPHI0PXFObcnPsiREofLw4lcuIRKZX-JOSd3J303kbhR38Ww6GtYZyPBderu23ltLVU0DHe2_fznRzGrLvrKtskn2AuQO6GDZXLSxmsuttl0rqP0NmFibQftym8W6Svt4EDdqVJv3gJfWHgXVqEApOMyBwiQF4V5Er0ffph1WU2CiZyVXTXWXmbM15kfFopUWHEIn2fUkIao1bMvCygUgVHZo7D4z2RHFIiYTrbzH-HUXaJNL25J5XemtJREP3el-CQAY0B7-8CuuAeR4jFmccfWSt9o83v7Og8IDx7TOcXdvoLCU2OwrSe9BpUdj0G-FDWbhbdS0OVq_5TWEbGJp20kQY_sqkX4qahYknootf3J1KrpL-9HB89JNWEdnrKEjyKFJDJJs37i0pl5LYtpso4gZR0fI8IxhrTSuP0ap-D0JOPySAdWcV_Fr3NqdPpc1FLpzHv_KCehF1YSlGIMkQdbutuqHkxUEoP3KoRlGK8N15IG7Ex9_iy7w_vrIpDWhSR5DHjCMoKsxY3SK2NyV7PvkntD5ocFTsRhgb0m7TFZTKIeJRJsFAiIA4sl9MAzaP0Qb1t8wOveSit7h7OuNQg2PuUexCLm8VgzppgwDRR9cP7L1p1igfxcuA3y6cFAu89_Wal8obqioGA5WLLnUskRnrm88xy5s_VyrXvJ_D7LtJZPspAZAYZ-fQPdbPA_XcBbte4S9LwR_kh3DBrjZ64hnRYhA8tovNCp77xPbHtXCbM-XRJ74JuZsLtFZMQF_-aW0vvb0_WJdjxVr0QrxFx4NlDorPbufmrL4algq_GjIR2HXgZfIAuzVSdsJv2JO4i3B1T5YyXJWeMFqVwh2Uy8XFGxvUdChYzP22lvcquIBf-d4dJe97VkBgHEpDOzmOOxapmicLkoVokaEskbZ6GUGyrTiawqusKkwuArqmUTFompGUActwmdMjSsoH5I4CMy_4OKqe5cJZl9V16HmoTs1zbyOejMiZcau2Y_IOBt2HzxhY-sQorqgydE2LhVOfAJw9qKVr74yyM8FdYg6fh_aQS1Wif3_q01c9RuKlvShkXcail7-Ajj8GiWhuNNkGlIUi1TBo5D6IKEN7lK55HDDxK0Od4iQ4o_ugJOTTlkXUsu0eWD4OVnYMcJoT-G_fDNJqNv3_dfTjE-rTEh-m2PTv9V2t6NTTtTwxcAc0ZVTrDYhFRGWwAhuBrREN4g8s6gyBLvJi0AfNDxMDU6LTR-5r32AFs5yoPsPKAkJiUuL1u83XBl1cX3EU63Rp-o0_J2i-cv-xPWnyKGEiteUCHiFzUelw7Cwrv7GPCGNcSuAOCBdGfi0kqKrWEpL-wBrAh60PY6BDo3G7oasaqOu06Y3b172RqiNunaXU2f99Sw_8lNQrym6y9UVrutKY_tDY6Qdgbbi3PWczybT2wkOZigRSxhz-92bvXsZLHIEj_MVwNBCBDSw6gLFi5bUD7dbObxrsAtYAqMvKPvZeIgA.I0nF7k7SCXRuBLNJvwjOTZ3FK9Q6kX2Gpi8R5FfhE6s"/>
+      <entry key="groupFilters"/>
+      <entry key="groupMembershipDeltaToken" value="Q4Dlow3g0Hgc-_s-aGPRR8HW9knLREuxIAIaVbScMeGH3ayZWib8QzHnjyHKR_w4sdyKS2cqQGjLHH_8qAFpKk--0-B2zXa-PtSFtnevJnI66IUJYZsASLapEx5HUJVpPqUegBPve6a8QNFJddu8W0QzCj9x1tg8Br-t_iR8-6FH6mCVzhJUElg5aSrpYEl8Qkoc7pWAbPdF7t6QNkMLmI_0FaBxPPNGsP_EwC0t-t0YU0D_lIE6AWskC1mWexx4c09BgS0d8o00Fnu8sNdbS33FFOBbSPsqcdhSFstoZKrbAmd8MXPXtKch9ELF0NEqfOqwIjTh0iV5iwYNUiBj-2bKYGaN-N6S43b-V3XKMP_-OMuTjeo_X5ejwHIR2lOvG5IijTEvvAbmV73LWeb6_rtYBGOEEnrCWh54H0ohT84wzcS1wKgT61b82-19tEni9PyfCMIj-TG1sO95a8OFMHTVTv1g6SVUdSa9VgX-PhkrfdpK0Akf7DkkktzME6RB65F8Kosk_VzkZXT1wpVj_O7TTMPK7FRreQUiDabZxaXMlZ4ds4xb4xVJNCkebJT-v4aeU1Ai5stryz1KEPsn-3V-Suz1nO4FLnCSD3R5eKi9K4b9dYYAVfUFy6BIR2FbN3Fxt0DE07bs8yF_lxuC9whb-sh5yk0yq_hsZW95pXT-bPlq4qMVp3OAZkJJFL_-aLLnsOnnkY10i7K8qs6xIC2HAxtqG005RwzAfPxdK1zjAwGcYpS8thtK5RtJipcAjgMibatLwWRhvTj6rOUFF_q1mbGOLmX2r2PJyaRM2xuK-cxU5cLeonOLG6MpBRU5cDcEHcjiLteWEbR2YlgGSbLR5fqthmfvDsZ8gu_aToehQFlhzGotP6o4kRX2GSs1HQlU4ryqwcfcrbxZ6SAGl_iBxB3J4vBlFff50UNW6OMxKrLard9qkdzaVqNv8KO-_P-FLA7URUklN5-nr_J3gxxKaW0tlAV4g78Oq1ejS_k_gqtaykcBrpAmFOhIp6zE29QHfODHbArLVf30qw9VmIWivhvDwOExsiIifgX0310j9q6ZrRNvZBEW16Y-Vbgq14Krke41pOfhajZXdJWFKFkGrV6_IzI6lfMMf8eW6-WhaknZ3qJqnNYKH2WhY0ieg2oq0vtgqITPcpPqYf7_oTX4KUEdkojmHggKCoYos6GbRV95XBM9bI2xkVa61v7bZEIFKFXFjqPuJJTQbfxgX0D_qGRPe1BXPIc_tQzawXg7e20jKmNcT3YuR3HbPsRg3Q3-4S-4ww1zFH4zQtO7-ynZdqBS1th6AlnSP47xqvxk8OEXBWJKbO1_d0iRUIbt.l1kdCKX5lpbI3O1cjcku2F8nsiU3IBtgEajHpIuJAQI"/>
+      <entry key="groupMembershipFilters"/>
+      <entry key="isB2CTenant">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="isCaeEnabled">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="mailContactFilter"/>
+      <entry key="manageExchangeOnline">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="manageO365Groups">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="nativeChangeDetectionAttributeScope" value="entitlements"/>
+      <entry key="nativeChangeDetectionAttributes"/>
+      <entry key="nativeChangeDetectionEnabled">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="nativeChangeDetectionOperations"/>
+      <entry key="pageSize"/>
+      <entry key="password" value="1:ACP:F5SIUMspcWkDM/S6+8gVmJ9mFsOyWTxEJOUGTVqK7a8="/>
+      <entry key="privateKeyPassword" value="1:ACP:h+QtoyW8YxOb+Egcn/cquFTgyCG33TY6lkufTYBTpDc="/>
+      <entry key="private_key_to_update"/>
+      <entry key="refresh_token" value="1:ACP:nZz+BXY7kfn8DNXRZ0wPCPtB1fm4JOE1XGS7BFtu9AI="/>
+      <entry key="samlRequestBody"/>
+      <entry key="supportsAdvancedAccountFilter">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="supportsAdvancedGroupFilter">
+        <value>
+          <Boolean/>
+        </value>
+      </entry>
+      <entry key="sysDescriptions">
+        <value>
+          <Map>
+            <entry key="en_US"/>
+          </Map>
+        </value>
+      </entry>
+      <entry key="teamsAppProxyId"/>
+      <entry key="teamsBotId"/>
+      <entry key="teamsBotSecret" value="1:ACP:5zN58ZTOj7qSMQcwHhZKzj8NyIPX28NwnC1d7g4/WbI="/>
+      <entry key="teamsBotUrl"/>
+      <entry key="templateApplication" value="Azure Active Directory"/>
+      <entry key="tenantId"/>
+      <entry key="useMSGraphAPI">
+        <value>
+          <Boolean>true</Boolean>
+        </value>
+      </entry>
+      <entry key="userFilters"/>
+      <entry key="username"/>
+    </Map>
+  </Attributes>
+  <Owner>
+    <Reference class="sailpoint.object.Identity" name="spadmin"/>
+  </Owner>
+  <ProvisioningForms>
+    <Form name="Create account" objectType="account" type="Create">
+      <Attributes>
+        <Map>
+          <entry key="pageTitle" value="Create account"/>
+        </Map>
+      </Attributes>
+      <Section label="Account" name="Account">
+        <Field displayName="con_prov_policy_azure_ad_accounttype" name="accountType" postBack="true" reviewRequired="true" section="Account" type="string" value="User">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>User</String>
+                <String>Guest User B2B</String>
+                <String>Local User B2C</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+          <Attributes>
+            <Map>
+              <entry key="hidden">
+                <value>
+                  <Script>
+                    <Source>
+                                   import sailpoint.object.Form;
+                      
+                                   Object objType = field.getValue();
+                                   
+                                   String requiredAttribute = "|userPrincipalName|displayName|mailNickname|password|";
+                                   String booleanAttr = "|sendInvitationMessage|forceChangePasswordNextLogin|accountEnabled|enableLocalAccount|b2cForceChangePasswordNextLogin|enableSocialAccount|";
+                                   String locationAttr = "|invitedUserUsageLocation|usageLocation|";
+                                   
+                                   Form.Section section = null ;
+                                   
+                                   for(Form.Section s : form.getSections()) {
+                               
+                                      if (s != null &amp;&amp; !(objType.equals(s.getName()) ) &amp;&amp; !("Account".equals(s.getName())) ) {
+                                        form.remove(s);
+                                     
+                                      }
+                                   }
+                                   
+                                   
+                                   switch(objType) {
+                                   
+                                      case "Guest User B2B"   : section = form.getSection("Guest User B2B");
+                                                                requiredAttribute = "|invitedUserEmailAddress|inviteRedirectUrl|sendInvitationMessage|";
+                                                                break;
+                                      case "User"             : section = form.getSection("User");
+                                                                requiredAttribute = "|userPrincipalName|displayName|mailNickname|password|";
+                                                                break;
+                                      case "Local User B2C"   : section = form.getSection("Local User B2C");
+                                                                requiredAttribute = "|signInNameType|signInNameValue|localAccountDisplayName|b2cPassword|";
+                                   }
+                                   
+                                   
+                                   if (section != null &amp;&amp; section.getFields() != null ) {
+                                        
+                                        for (Object field : section.getFields()) {
+                                             String name = field.getName();
+                                             if (name != null &amp;&amp; name.indexOf(":") &gt; 0 ) {
+                                                 String[] nameKeys = name.split(":");
+                                                 
+                                                 if( !(nameKeys.length &gt; 2) ) {
+                                                    continue;
+                                                 }
+                                                 
+                                                 if ( requiredAttribute.contains("|" + nameKeys[2] + "|") ) {
+                                                     field.setRequired(true);
+                                                 }
+                                                 
+                                                 if ( booleanAttr.contains("|" + nameKeys[2] + "|") ) {
+                                                     field.setValue("true");
+                                                 }
+                                                 
+                                                 if ( locationAttr.contains("|" + nameKeys[2] + "|") ) {
+                                                     field.setValue("United States;US");
+                                                 }
+                                             }              
+                                          }
+                                   
+                                   }
+                                   
+                                   return false;
+                               </Source>
+                  </Script>
+                </value>
+              </entry>
+            </Map>
+          </Attributes>
+        </Field>
+      </Section>
+      <Section label="User" name="User">
+        <Field displayName="con_prov_policy_azure_ad_userPrincipalName" helpKey="help_con_prov_policy_azure_ad_userPrincipalName" name="userPrincipalName" reviewRequired="true" section="User" type="string">
+          <Script>
+            <Source>return identity.getFirstname().toLowerCase() + "." + identity.getLastname().toLowerCase() + "@sailpointlab2026outlook.onmicrosoft.com";</Source>
+          </Script>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_password" helpKey="help_con_prov_policy_azure_ad_password" name="password" reviewRequired="true" section="User" type="secret" value="Welcome@2026#Lab"/>
+        <Field displayName="con_prov_policy_azure_ad_displayName" helpKey="help_con_prov_policy_azure_ad_displayName" name="displayName" reviewRequired="true" section="User" type="string">
+          <Script>
+            <Source>return identity.getFirstname() + " " + identity.getLastname();</Source>
+          </Script>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_mailNickname" helpKey="help_con_prov_policy_azure_ad_mailNickname" name="mailNickname" reviewRequired="true" section="User" type="string">
+          <Script>
+            <Source>return identity.getFirstname().toLowerCase() + "." + identity.getLastname().toLowerCase();</Source>
+          </Script>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_accountEnabled" helpKey="help_con_prov_policy_azure_ad_accountEnabled" name="accountEnabled" reviewRequired="true" section="User" type="boolean" value="true"/>
+        <Field displayName="con_prov_policy_azure_ad_forceChangePassword" helpKey="help_con_prov_policy_azure_ad_forceChangePassword" name="forceChangePasswordNextLogin" reviewRequired="true" section="User" type="boolean" value="true"/>
+        <Field displayName="con_prov_policy_azure_ad_department" helpKey="help_con_prov_policy_azure_ad_department" name="department" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_jobTitle" helpKey="help_con_prov_policy_azure_ad_jobTitle" name="jobTitle" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_isFederatedDomain" helpKey="help_con_prov_policy_azure_ad_isFederatedDomain" name="isFederatedDomain" reviewRequired="true" section="User" type="boolean"/>
+        <Field displayName="con_prov_policy_azure_ad_immutableId" helpKey="help_con_prov_policy_azure_ad_immutableId" name="immutableId" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_passwordPolicies" helpKey="help_con_prov_policy_azure_ad_passwordPolicies" name="passwordPolicies" reviewRequired="true" section="User" type="string">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>DisablePasswordExpiration</String>
+                <String>DisableStrongPassword</String>
+                <String>DisablePasswordExpiration, DisableStrongPassword</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_otherMails" helpKey="help_con_prov_policy_azure_ad_otherMails" multi="true" name="otherMails" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_givenName" helpKey="help_con_prov_policy_azure_ad_givenName" name="givenName" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_surname" helpKey="help_con_prov_policy_azure_ad_surname" name="surname" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_usageLocation" helpKey="help_con_prov_policy_azure_ad_usageLocation" name="usageLocation" reviewRequired="true" section="User" type="string" value="United States;US">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>Australia;AU</String>
+                <String>Canada;CA</String>
+                <String>France;FR</String>
+                <String>Germany;DE</String>
+                <String>Greece;GR</String>
+                <String>Hong Kong;HK</String>
+                <String>Hungary;HU</String>
+                <String>Iceland;IS</String>
+                <String>India;IN</String>
+                <String>Israel;IL</String>
+                <String>Italy;IT</String>
+                <String>NetherLands;NL</String>
+                <String>New Zealand;NZ</String>
+                <String>Peru;PE</String>
+                <String>Philippines;PH</String>
+                <String>Poland;PL</String>
+                <String>Russian federation;RU</String>
+                <String>South Africa;ZA</String>
+                <String>Switzerland;CH</String>
+                <String>Ukrain;UA</String>
+                <String>United Kingdom;GB</String>
+                <String>United States;US</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_country" helpKey="help_con_prov_policy_azure_ad_country" name="country" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_state" helpKey="help_con_prov_policy_azure_ad_state" name="state" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_city" helpKey="help_con_prov_policy_azure_ad_city" name="city" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_streetAddress" helpKey="help_con_prov_policy_azure_ad_streetAddress" name="streetAddress" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_postalCode" helpKey="help_con_prov_policy_azure_ad_postalCode" name="postalCode" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_physicalDeliveryOfficeName" helpKey="help_con_prov_policy_azure_ad_physicalDeliveryOfficeName" name="physicalDeliveryOfficeName" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_preferredLanguage" helpKey="help_con_prov_policy_azure_ad_preferredLanguage" name="preferredLanguage" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_telephoneNumber" helpKey="help_con_prov_policy_azure_ad_telephoneNumber" name="telephoneNumber" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_mobile" helpKey="help_con_prov_policy_azure_ad_mobile" name="mobile" reviewRequired="true" section="User" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_faxNumber" helpKey="help_con_prov_policy_azure_ad_faxNumber" name="facsimileTelephoneNumber" reviewRequired="true" section="User" type="string"/>
+      </Section>
+      <Section label="Guest User B2B" name="Guest User B2B">
+        <Field displayName="con_prov_policy_azure_ad_invitedUserEmailAddress" helpKey="help_con_prov_policy_azure_ad_invitedUserEmailAddress" name="invitedUserEmailAddress" reviewRequired="true" section="Guest User B2B" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_inviteRedirectUrl" helpKey="help_con_prov_policy_azure_ad_inviteRedirectUrl" name="inviteRedirectUrl" reviewRequired="true" section="Guest User B2B" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_displayName" helpKey="help_con_prov_policy_azure_ad_invitedUserDisplayName" name="invitedUserDisplayName" reviewRequired="true" section="Guest User B2B" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_sendInvitationMessage" helpKey="help_con_prov_policy_azure_ad_sendInvitationMessage" name="sendInvitationMessage" reviewRequired="true" section="Guest User B2B" type="boolean" value="true"/>
+        <Field displayName="con_prov_policy_azure_ad_customizedMessageBody" helpKey="help_con_prov_policy_azure_ad_customizedMessageBody" name="customizedMessageBody" reviewRequired="true" section="Guest User B2B" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_usageLocation" helpKey="help_con_prov_policy_azure_ad_invitedUserUsageLocation" name="invitedUserUsageLocation" reviewRequired="true" section="Guest User B2B" type="string" value="United States;US">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>Australia;AU</String>
+                <String>Canada;CA</String>
+                <String>France;FR</String>
+                <String>Germany;DE</String>
+                <String>Greece;GR</String>
+                <String>Hong Kong;HK</String>
+                <String>Hungary;HU</String>
+                <String>Iceland;IS</String>
+                <String>India;IN</String>
+                <String>Israel;IL</String>
+                <String>Italy;IT</String>
+                <String>NetherLands;NL</String>
+                <String>New Zealand;NZ</String>
+                <String>Peru;PE</String>
+                <String>Philippines;PH</String>
+                <String>Poland;PL</String>
+                <String>Russian federation;RU</String>
+                <String>South Africa;ZA</String>
+                <String>Switzerland;CH</String>
+                <String>Ukrain;UA</String>
+                <String>United Kingdom;GB</String>
+                <String>United States;US</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+        </Field>
+      </Section>
+      <Section label="Local User B2C" name="Local User B2C">
+        <Field displayName="con_prov_policy_azure_ad_signInNameType" helpKey="help_con_prov_policy_azure_ad_signInNameType" name="signInNameType" reviewRequired="true" section="Local User B2C" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_signInNameValue" helpKey="help_con_prov_policy_azure_ad_signInNameValue" name="signInNameValue" reviewRequired="true" section="Local User B2C" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_displayName" helpKey="help_con_prov_policy_azure_ad_displayName" name="localAccountDisplayName" reviewRequired="true" section="Local User B2C" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_accountEnabled" helpKey="help_con_prov_policy_azure_ad_accountEnabled" name="enableLocalAccount" reviewRequired="true" section="Local User B2C" type="boolean"/>
+        <Field displayName="con_prov_policy_azure_ad_password" helpKey="help_con_prov_policy_azure_ad_password" name="b2cPassword" reviewRequired="true" section="Local User B2C" type="secret"/>
+        <Field displayName="con_prov_policy_azure_ad_forceChangePassword" helpKey="help_con_prov_policy_azure_ad_forceChangePassword" name="b2cForceChangePasswordNextLogin" reviewRequired="true" section="Local User B2C" type="boolean" value="true"/>
+      </Section>
+    </Form>
+    <Form name="Create group" objectType="group" type="Create">
+      <Attributes>
+        <Map>
+          <entry key="pageTitle" value="Create group"/>
+        </Map>
+      </Attributes>
+      <Section>
+        <Field displayName="con_prov_policy_azure_ad_displayName" helpKey="help_con_prov_policy_azure_ad_groupDisplayName" name="displayName" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_mailNickname" helpKey="help_con_prov_policy_azure_ad_groupMailNickname" name="mailNickname" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_description" helpKey="help_con_prov_policy_azure_ad_description" name="description" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_groupType" helpKey="help_con_prov_policy_azure_ad_groupType" name="groupTypes" required="true" reviewRequired="true" type="string">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>Security</String>
+                <String>Office365</String>
+                <String>DistributionList</String>
+                <String>MailEnabledSecurity</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_teamsEnabled" helpKey="help_con_prov_policy_azure_ad_teamsEnabled" name="teamsEnabled" type="boolean"/>
+        <Field displayName="con_prov_policy_azure_ad_addOwnerAsMember" helpKey="help_con_prov_policy_azure_ad_addOwnerAsMember" name="addOwnerAsMember" reviewRequired="true" type="boolean" value="true"/>
+        <Field displayName="con_prov_policy_azure_ad_groupOwners" helpKey="help_con_prov_policy_azure_ad_groupOwners" multi="true" name="owners" type="string"/>
+      </Section>
+    </Form>
+    <Form name="Update group" objectType="group" type="Update">
+      <Attributes>
+        <Map>
+          <entry key="pageTitle" value="Update group"/>
+        </Map>
+      </Attributes>
+      <Section>
+        <Field displayName="con_prov_policy_azure_ad_displayName" helpKey="help_con_prov_policy_azure_ad_groupDisplayName" name="displayName" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_mailNickname" helpKey="help_con_prov_policy_azure_ad_groupMailNickname" name="mailNickname" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_description" helpKey="help_con_prov_policy_azure_ad_description" name="description" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_groupType" helpKey="help_con_prov_policy_azure_ad_groupType" multi="true" name="groupTypes" type="string">
+          <Attributes>
+            <Map>
+              <entry key="readOnly" value="true"/>
+            </Map>
+          </Attributes>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_groupOwners" helpKey="help_con_prov_policy_azure_ad_groupOwners" multi="true" name="owners" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_mailEnabled" helpKey="help_con_prov_policy_azure_ad_mailEnabled" multi="true" name="mailEnabled" type="boolean">
+          <Attributes>
+            <Map>
+              <entry key="readOnly" value="true"/>
+            </Map>
+          </Attributes>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_securityEnabled" helpKey="help_con_prov_policy_azure_ad_securityEnabled" name="securityEnabled" type="boolean">
+          <Attributes>
+            <Map>
+              <entry key="readOnly" value="true"/>
+            </Map>
+          </Attributes>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_teamsEnabled" helpKey="help_con_prov_policy_azure_ad_teamsEnabled" name="teamsEnabled" type="boolean"/>
+        <Field displayName="con_prov_policy_azure_ad_addOwnerAsMember" helpKey="help_con_prov_policy_azure_ad_addOwnerAsMember" name="addOwnerAsMember" reviewRequired="true" type="boolean" value="true"/>
+      </Section>
+    </Form>
+    <Form name="Create Channel" objectType="channel" type="Create">
+      <Attributes>
+        <Map>
+          <entry key="pageTitle" value="Create Channel"/>
+        </Map>
+      </Attributes>
+      <Section>
+        <Field displayName="con_prov_policy_azure_ad_channel_team_email" helpKey="help_con_prov_policy_azure_ad_channel_team_email" name="teamEmail" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_channel_displayname" helpKey="help_con_prov_policy_azure_ad_channel_displayname" name="displayName" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_channel_description" helpKey="help_con_prov_policy_azure_ad_channel_description" name="description" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_channel_membership_type" helpKey="help_con_prov_policy_azure_ad_channel_membership_type" name="membershipType" reviewRequired="true" type="string">
+          <AllowedValuesDefinition>
+            <Value>
+              <List>
+                <String>Standard</String>
+                <String>Private</String>
+              </List>
+            </Value>
+          </AllowedValuesDefinition>
+        </Field>
+        <Field displayName="con_prov_policy_azure_ad_channel_owners" helpKey="help_con_prov_policy_azure_ad_channel_owners" multi="true" name="owners" reviewRequired="true" type="string"/>
+      </Section>
+    </Form>
+    <Form name="Create Role" objectType="role" type="Create">
+      <Attributes>
+        <Map>
+          <entry key="pageTitle" value="Create Role"/>
+        </Map>
+      </Attributes>
+      <Section>
+        <Field displayName="con_prov_policy_azure_ad_role_displayName" helpKey="help_con_prov_policy_azure_ad_role_displayName" name="displayName" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_role_description" helpKey="help_con_prov_policy_azure_ad_role_description" name="description" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_rolePermissions" helpKey="help_con_prov_policy_azure_ad_rolePermissions" multi="true" name="rolePermissions" required="true" reviewRequired="true" type="string"/>
+        <Field displayName="con_prov_policy_azure_ad_role_isEnabled" helpKey="help_con_prov_policy_azure_ad_role_isEnabled" name="isEnabled" type="boolean" value="true"/>
+      </Section>
+    </Form>
+  </ProvisioningForms>
+  <Schemas>
+    <Schema displayAttribute="displayName" identityAttribute="objectId" instanceAttribute="" nativeObjectType="account" objectType="account">
+      <AttributeDefinition name="accountEnabled" type="boolean">
+        <Description>True if the account is enabled; otherwise, false</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="assignedLicenses" type="string">
+        <Description>The licenses that are assigned to the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="assignedPlans" schemaObjectType="servicePlan" type="string">
+        <Description>The plans that are assigned to the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="city" type="string">
+        <Description>The city in which the user is located</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="country" type="string">
+        <Description>The country/region in which the user is located</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="department" type="string">
+        <Description>The name for the department in which the user works</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="dirSyncEnabled" type="string">
+        <Description>Indicates whether this object was synced from the on-premises directory</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="disabledPlans" type="string">
+        <Description>The plans that are not assigned to user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="displayName" type="string">
+        <Description>The name displayed in the address book for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="facsimileTelephoneNumber" type="string">
+        <Description>The telephone number of the user's business fax machine</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="givenName" type="string">
+        <Description>First name of user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="groups" schemaObjectType="group" type="string">
+        <Description>Groups assigned to a user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="appRoleAssignments" schemaObjectType="applicationRole" type="string">
+        <Description>Application roles assigned to a user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="immutableId" type="string">
+        <Description>This property is used to associate an on-premises ActiveDirectory user account to their Microsoft Entra ID user object</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="jobTitle" type="string">
+        <Description>The user's job title</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="lastDirSyncTime" type="string">
+        <Description>Indicates the last time at which the object was synced with the on-premises directory</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mail" type="string">
+        <Description>The SMTP address for the user, for example, "john@contoso.onmicrosoft.com"</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mailNickname" type="string">
+        <Description>The mail alias for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="signInNames" type="string">
+        <Description>Specifies the collection of sign-in names for a local account in an Azure Active Directory B2C tenant</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="userIdentities" type="string">
+        <Description>Specifies the collection of userIdentities for a social user account in an Azure Active Directory B2C tenant</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="creationType" type="string">
+        <Description>Indicates whether the user account is a local account for an Azure Active Directory B2C tenant</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mobile" type="string">
+        <Description>The primary cellular telephone number for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="objectId" type="string">
+        <Description>The unique identifier for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="onPremisesSecurityIdentifier" type="string">
+        <Description>Contains the on-premises security identifier (SID) for the user that was synchronized from on-premises to the cloud</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="otherMails" type="string">
+        <Description>A list of additional email addresses for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="passwordPolicies" type="string">
+        <Description>Specifies password policies for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="physicalDeliveryOfficeName" type="string">
+        <Description>The office location in the user's place of business</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="postalCode" type="string">
+        <Description>The ZIP OR postal code for the user's postal address</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="preferredLanguage" type="string">
+        <Description>Preferred written or spoken language for a person</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="proxyAddresses" type="string">
+        <Description>Proxy addresses, for example: ["SMTP: bob@contoso.com", "smtp: bob@sales.contoso.com"]</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="roles" schemaObjectType="role" type="string">
+        <Description>Administrator Role assigned to user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="sipProxyAddress" type="string">
+        <Description>Specifies the voice over IP (VOIP) session initiation protocol (SIP) address for the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="state" type="string">
+        <Description>The state or province in the user's address</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="streetAddress" type="string">
+        <Description>The street address of the user's place of business</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="surname" type="string">
+        <Description>Last name of the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="telephoneNumber" type="string">
+        <Description>The primary telephone number of the user's place of business</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="usageLocation" type="string">
+        <Description>A two letter country code indicating usage location</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="userPrincipalName" type="string">
+        <Description>The user principal name (UPN) of the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="userType" type="string">
+        <Description>Type of the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="manager" type="string">
+        <Description>Manager of the user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="channels" schemaObjectType="channel" type="string">
+        <Description>List of channel membership of a user</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="azureEligibleRoles" schemaObjectType="azureEligibleRole" type="string">
+        <Description>List of Azure Eligible Roles</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="azureActiveRoles" schemaObjectType="azureActiveRole" type="string">
+        <Description>List of Azure Active Roles</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="azureADEligibleRoles" schemaObjectType="azureADEligibleRole" type="string">
+        <Description>List of Microsoft Entra ID Eligible Roles</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="azureADActiveRoles" schemaObjectType="azureADActiveRole" type="string">
+        <Description>List of Microsoft Entra ID Active Roles</Description>
+      </AttributeDefinition>
+      <AttributeDefinition entitlement="true" managed="true" multi="true" name="accessPackages" schemaObjectType="accessPackage" type="string">
+        <Description>List of Access Packages assigned to the user</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="azureADEligibleRole" objectType="azureADEligibleRole">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Eligible Role Display Name</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>Microsoft Entra ID Eligible Role ID</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isBuiltIn" type="string">
+        <Description>Indicates whether role is custom or built-in</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="roleName" type="string">
+        <Description>Name of the role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="scope" type="string">
+        <Description>Scope at which role can be assigned</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="displayName" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="applicationRole" objectType="applicationRole">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>The display name for the application role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="spn_description" type="string">
+        <Description>Description of service principal</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="appRole_description" type="string">
+        <Description>Description of application role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>The unique identifier for the application role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="allowedMemberTypes" type="string">
+        <Description>Allowed member types for application role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isEnabled" type="string">
+        <Description>States whether the application role is enabled or not</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="value" type="string">
+        <Description>Value of the application role</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" featuresString="PROVISIONING" identityAttribute="id" instanceAttribute="" nativeObjectType="role" objectType="role">
+      <AttributeDefinition name="description" type="string">
+        <Description>The description for the Microsoft Entra ID role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="displayName" type="string">
+        <Description>The display name for the Microsoft Entra ID role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>The unique identifier for the Microsoft Entra ID role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isBuiltIn" type="boolean">
+        <Description>Flag indicating whether the role is part of the default set included in Microsoft Entra ID or a custom role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isEnabled" type="boolean">
+        <Description>Flag indicating whether the role is enabled for assignment. If false the role is not available for assignment</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="rolePermissions" type="string">
+        <Description>List of permissions included in the role</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="displayName" displayAttribute="displayName" identityAttribute="objectId" instanceAttribute="" nativeObjectType="servicePlan" objectType="servicePlan">
+      <AttributeDefinition name="objectId" type="string">
+        <Description>Unique identifier for the service plan which is a combination of skuId and servicePlanId separated by colon (:).</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="skuId" type="string">
+        <Description>Unique identifier (GUID) for the License Pack.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="skuPartNumber" type="string">
+        <Description>The SKU part number of the License Pack. For example, AAD_PREMIUM.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="appliesTo" type="string">
+        <Description>Object types to which the license pack can be assigned. For example: User, Company.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Display name of service plan which is a combination of skuPartNumber and servicePlanName separated by colon (:).</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="servicePlanId" type="string">
+        <Description>Unique identifier of the service plan.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="servicePlanName" type="string">
+        <Description>The name of the service plan.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="provisioningStatus" type="string">
+        <Description>The provisioning status of the service plan.</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="azureADActiveRole" objectType="azureADActiveRole">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Microsoft Entra ID Role Display Name</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>Microsoft Entra ID Active Role ID</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isBuiltIn" type="string">
+        <Description>Indicates whether role is custom or built-in</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="roleName" type="string">
+        <Description>Name of the role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="scope" type="string">
+        <Description>Scope at which role can be assigned</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="accessPackage" objectType="accessPackage">
+      <AttributeDefinition name="id" type="string">
+        <Description>Unique identifier of the Access Package.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Display name made by combining Access Package name and Policy name.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="description" type="string">
+        <Description>Description of the Access Package.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="policyDescription" type="string">
+        <Description>Description of the Access Package's policy.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="expiration" type="string">
+        <Description>Expiration time for the Access Package's policy.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isHidden" type="boolean">
+        <Description>Indicates whether the Access Package is hidden from end users on My Access portal.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="catalog" type="string">
+        <Description>Container where the Access Package resides.</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="description" displayAttribute="displayName" featuresString="PROVISIONING" identityAttribute="id" instanceAttribute="" nativeObjectType="channel" objectType="channel">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Display name of the channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="description" type="string">
+        <Description>Decription of the channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>The channel's unique identifier</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="email" type="string">
+        <Description>Email address of the channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="webUrl" type="string">
+        <Description>Hyperlink of the channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="membershipType" type="string">
+        <Description>Type of the channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="owners" type="string">
+        <Description>The list of owners of the private channel</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="createdDateTime" type="string">
+        <Description>Creation timestamp of the channel </Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isFavoriteByDefault" type="boolean">
+        <Description>Indicates whether the channel should automatically be marked 'favorite' for all members of the team</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="teamEmail" type="string">
+        <Description>The email address of the parent team</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="azureActiveRole" objectType="azureActiveRole">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Active Role Display Name</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>Azure Active Role ID</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isBuiltIn" type="string">
+        <Description>Indicates whether role is custom or built-in</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="roleName" type="string">
+        <Description>Name of the role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="scope" type="string">
+        <Description>Scope at which role can be assigned</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema aggregationType="group" descriptionAttribute="" displayAttribute="displayName" identityAttribute="id" instanceAttribute="" nativeObjectType="azureEligibleRole" objectType="azureEligibleRole">
+      <AttributeDefinition name="displayName" type="string">
+        <Description>Eligible Role Display Name</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="id" type="string">
+        <Description>Azure Eligible Role ID</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="isBuiltIn" type="string">
+        <Description>Indicates whether role is custom or built-in</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="roleName" type="string">
+        <Description>Name of the role</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="scope" type="string">
+        <Description>Scope at which role can be assigned</Description>
+      </AttributeDefinition>
+    </Schema>
+    <Schema cloudAccessType="group" descriptionAttribute="description" displayAttribute="displayName" featuresString="PROVISIONING" hierarchyAttribute="memberOf" identityAttribute="objectId" instanceAttribute="" nativeObjectType="group" objectType="group">
+      <AttributeDefinition name="description" type="string">
+        <Description>Description for the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="dirSyncEnabled" type="string">
+        <Description>Indicates whether this object was synced from the on-premises directory.</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="displayName" type="string">
+        <Description>The display name for the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="groupTypes" type="string">
+        <Description>Type of the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="lastDirSyncTime" type="string">
+        <Description>Indicates the last time at which the object was synced with the on-premises directory</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mail" type="string">
+        <Description>The SMTP address for the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mailEnabled" type="string">
+        <Description>Specifies whether the group is mail-enabled</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="mailNickname" type="string">
+        <Description>The mail alias for the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="objectId" type="string">
+        <Description>Group ID</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="onPremisesSecurityIdentifier" type="string">
+        <Description>Contains the on-premises security identifier (SID) for the group that was synchronized from on-premises to the cloud</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="proxyAddresses" type="string">
+        <Description>Proxy addresses of the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="securityEnabled" type="string">
+        <Description>Specifies whether the group is a security group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition name="teamsEnabled" type="string">
+        <Description>Specifies whether teams has been enabled for the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="owners" type="string">
+        <Description>Owners of the group</Description>
+      </AttributeDefinition>
+      <AttributeDefinition multi="true" name="memberOf" type="string">
+        <Description>Group Membership</Description>
+      </AttributeDefinition>
+    </Schema>
+  </Schemas>
+  <ApplicationScorecard/>
+</Application>
